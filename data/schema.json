@@ -1,0 +1,146 @@
+{
+  "repo": "swiss-federal-supreme-court-decisions",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "bger-2023-4.parquet",
+      "rows": 118443,
+      "bytes": 12000370,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "docref",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "proc_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "merged_cases",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "division",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "division_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_judges",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "language",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "length",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "area_general",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "area_intermediate",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "area_detailed",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topic",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "issue",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_canton",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "proc_duration",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "app_class",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "app_represented",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "resp_class",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "resp_represented",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_binary",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cited_bger",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_cited_bger",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "cited_bge",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "n_cited_bge",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "leading_case",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "doi_version",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column32",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
